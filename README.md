@@ -1,4 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Zero-Gravity Kanban Board
+
+Zero-Gravity Kanban Board is a playful Next.js app that visualizes your tasks in a physics-based world. Tasks float, bounce, and interact with gravity—"done" tasks even float upward! Powered by Matter.js and Prisma, it offers a unique, interactive Kanban experience.
+
+## Website Preview
+![Zero-Gravity Kanban Preview](preview.png)
+
+## Prerequisites
+Before running the app, fill in the required environment variables (e.g., `DATABASE_URL` for Prisma/SQLite) into `.env.local` file. Alternatively, set the environment variables in your production environment before starting the app.
+
+## Features
+- Add, complete, and delete tasks with a fun physics UI
+- "Done" tasks float up and can be incinerated
+- Urgent tasks bounce less and appear darker
+- Double-click a task to mark as done/active
+- Beautiful, animated UI with playful design
+- Powered by Next.js, Matter.js, Prisma, and Tailwind CSS
+
+## Tutorial Video
+[![Zero-Gravity Kanban Tutorial](THUMBNAIL_URL)](VIDEO_LINK)
+
+## How to Use
+1. Run the development server:
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   pnpm dev
+   # or
+   bun dev
+   ```
+2. Open [http://localhost:3000](http://localhost:3000) in your browser.
+3. Add tasks, mark them done, and watch them float!
+
+---
+
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
